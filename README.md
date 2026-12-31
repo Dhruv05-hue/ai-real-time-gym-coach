@@ -1,5 +1,10 @@
 # 🏋️ AI Real-Time Gym Coach
 
+## 🌐 Live Application
+
+[Open AI Real-Time Gym Coach](https://ai-real-time-gym-coach-alaxkvnte9cmpqhururlez.streamlit.app/)
+
+
 An AI-powered real-time fitness coaching application that uses **Computer Vision, MediaPipe Pose Estimation, exercise-specific movement analysis, LLM-powered coaching, and Text-to-Speech** to act as an interactive virtual gym trainer.
 
 The application uses a webcam to analyze body movements in real time, automatically count exercise repetitions, monitor workout metrics, detect form issues, track sets, store workout data, and provide dynamic voice coaching during a workout.
