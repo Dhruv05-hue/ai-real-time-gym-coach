@@ -293,7 +293,7 @@ ai-real-time-gym-coach/
 ├── static/
 │   └── ...
 │
-├── main_app_updated.py
+├── main.py
 ├── requirements.txt
 ├── .gitignore
 └── README.md
@@ -421,7 +421,7 @@ Make sure files containing secrets are included in `.gitignore`.
 Start the Streamlit application:
 
 ```bash
-streamlit run main_app_updated.py
+streamlit run main.py
 ```
 
 Then open:
@@ -432,7 +432,6 @@ http://localhost:8501
 
 in your browser.
 
-> If your current entry-point filename differs, replace `main_app_updated.py` with the actual main application file.
 
 ---
 
